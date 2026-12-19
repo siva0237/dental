@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dental | Premium dental care and smile design</title>
+<meta name="description" content="Precise, comfortable dental care: check-ups, whitening, implants, veneers and aligners. Book a private consultation.">
+<meta property="og:title" content="Dental | Premium dental care and smile design">
+<meta property="og:description" content="Precise, comfortable dental care. Book a private consultation.">
+<meta name="theme-color" content="#130C08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#130C08; --bg2:#1B110B; --card:#24150D; --line:#3A2416;
+  --fg:#FBEFE6; --mute:#C9AF9B; --gold:#FFB584; --gold-strong:#FFD0A8; --ink:#130C08;
+  --display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --body:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --max:1180px; --gutter:max(20px, env(safe-area-inset-left, 0px));
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:84px}
+body{margin:0; background:var(--bg); color:var(--fg); font-family:var(--body); font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:var(--gold)}
+a:hover{color:var(--gold-strong)}
+:focus-visible{outline:2px solid var(--gold); outline-offset:3px; border-radius:4px}
+.skip{position:absolute; left:-999px; top:8px; background:var(--gold); color:var(--ink); padding:10px 16px; border-radius:6px; z-index:100; font-weight:700}
+.skip:focus{left:8px}
+.wrap{max-width:var(--max); margin:0 auto; padding-inline:max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{font-family:var(--display); font-weight:500; letter-spacing:-0.01em; margin:0; text-wrap:balance}
+h1{font-size:clamp(46px, 7vw, 92px); line-height:.98; font-weight:400}
+h2{font-size:clamp(34px, 4.6vw, 56px); line-height:1.05; font-weight:400}
+h3{font-size:26px; line-height:1.15}
+p{margin:0}
+.eyebrow{font-size:12.5px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--gold)}
+.btn{display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:0 30px; border-radius:2px; font:600 15px/1 var(--body); letter-spacing:.04em; text-decoration:none; cursor:pointer; border:1px solid var(--gold); transition:background .25s, color .25s, transform .25s}
+.btn-gold{background:var(--gold); color:var(--ink)}
+.btn-gold:hover{background:var(--gold-strong); color:var(--ink); transform:translateY(-1px)}
+.btn-line{background:transparent; color:var(--fg); border-color:#7D5B46}
+.btn-line:hover{border-color:var(--gold); color:var(--gold-strong)}
+
+/* Header */
+header.site{position:fixed; inset:0 0 auto 0; z-index:50; background:rgba(19,12,8,.82); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid rgba(58,36,22,.7); padding-top:env(safe-area-inset-top, 0px)}
+.bar{display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:72px}
+.brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--fg)}
+.brand span{font-family:var(--display); font-size:26px; letter-spacing:.32em; text-transform:uppercase; font-weight:500}
+nav.main{display:flex; align-items:center; gap:30px}
+nav.main a{color:var(--mute); text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.03em}
+nav.main a:hover{color:var(--fg)}
+nav.main .btn{min-height:44px; padding:0 22px; color:var(--ink)}
+nav.main .btn:hover{color:var(--ink)}
+.burger{display:none; background:none; border:1px solid var(--line); color:var(--fg); width:48px; height:48px; border-radius:4px; cursor:pointer; align-items:center; justify-content:center}
+@media (max-width: 900px){
+  .burger{display:inline-flex}
+  nav.main{position:absolute; left:0; right:0; top:100%; flex-direction:column; align-items:stretch; gap:0; background:var(--bg2); border-bottom:1px solid var(--line); padding:8px max(20px, env(safe-area-inset-left, 0px)) 20px; display:none}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 0; border-bottom:1px solid var(--line); font-size:16px}
+  nav.main .btn{margin-top:16px; border-bottom:1px solid var(--gold)}
+}
+
+/* Hero */
+.hero{position:relative; padding:160px 0 110px; overflow:hidden; background:radial-gradient(900px 520px at 85% 15%, rgba(255,181,132,.10), transparent 60%), var(--bg)}
+.hero .wrap{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:56px; align-items:center}
+.hero h1 em{font-style:italic; color:var(--gold)}
+.hero .lede{margin-top:28px; max-width:520px; font-size:19px; color:var(--mute)}
+.hero .cta{margin-top:40px; display:flex; flex-wrap:wrap; gap:14px}
+.hero .note{margin-top:28px; font-size:14px; color:var(--mute)}
+.hero-art{justify-self:center; width:min(100%, 440px)}
+@media (max-width: 900px){
+  .hero{padding:128px 0 80px}
+  .hero .wrap{grid-template-columns:1fr; gap:40px}
+  .hero-art{width:min(70%, 320px); justify-self:start}
+}
+
+/* Gallery */
+.gallery{display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:20px}
+figure.art{margin:0; background:linear-gradient(160deg,#3A2012,#160D08 70%); border:1px solid var(--line); display:flex; flex-direction:column; overflow:hidden}
+figure.art svg{display:block; width:100%; height:auto}
+figure.art figcaption{padding:16px 22px 20px; font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--mute); border-top:1px solid var(--line); margin-top:auto}
+.ico{width:32px; height:32px; fill:none; stroke:var(--gold); stroke-width:1.4; stroke-linecap:round; stroke-linejoin:round; flex:none}
+@media (max-width: 900px){.gallery{grid-template-columns:1fr}}
+
+/* Hero (orange format) */
+header.site{background:transparent; border-bottom-color:transparent; backdrop-filter:none; -webkit-backdrop-filter:none; transition:background .3s, border-color .3s}
+header.site.scrolled{background:rgba(19,12,8,.9); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom-color:rgba(58,36,22,.7)}
+header.site:not(.scrolled) .brand{color:#fff}
+header.site:not(.scrolled) .brand svg{stroke:#FFD3B0}
+header.site:not(.scrolled) nav.main a:not(.btn){color:#FFE2CC}
+header.site:not(.scrolled) nav.main a:not(.btn):hover{color:#fff}
+header.site:not(.scrolled) nav.main .btn{background:transparent; color:#fff; border-color:#FFD3B0}
+header.site:not(.scrolled) nav.main .btn:hover{background:rgba(255,255,255,.14); color:#fff}
+header.site:not(.scrolled) .burger{color:#fff; border-color:rgba(255,255,255,.45)}
+.hero2{position:relative; min-height:max(100svh, 740px); color:#FFE2CC; overflow:hidden; padding-top:calc(72px + env(safe-area-inset-top, 0px));
+  background:radial-gradient(48% 62% at 50% 46%, rgba(255,160,80,.42), transparent 72%), linear-gradient(135deg,#C4521C 0%,#9B3B12 55%,#6C2909 100%)}
+.h2{max-width:1480px; margin:0 auto; padding:36px clamp(24px, 4vw, 56px) 0; min-height:calc(max(100svh, 740px) - 72px - env(safe-area-inset-top, 0px));
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.9fr) minmax(0,.8fr); grid-template-rows:auto 1fr auto; column-gap:40px;
+  grid-template-areas:"intro art ." "head art cards" "info info info"}
+.intro2{grid-area:intro; max-width:300px; font-size:15px; line-height:1.6; color:#FFD3B0}
+.art2{grid-area:art; display:flex; align-items:center; justify-content:center; min-width:0}
+.art2 svg{height:clamp(320px, 56vh, 500px); width:auto; max-width:100%; animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.head2{grid-area:head; align-self:end; padding-bottom:44px; min-width:0}
+.hero2 h1{font-family:var(--body); font-weight:300; font-size:clamp(44px, 5.6vw, 88px); line-height:1.04; letter-spacing:-0.035em; color:#FFC59A; margin:0}
+.hero2 h1 b{font-weight:400; color:#fff}
+.head2 .cta{margin-top:30px; display:flex; flex-wrap:wrap; gap:12px}
+.hero2 .btn-gold{background:#fff; border-color:#fff; color:#6C2909}
+.hero2 .btn-gold:hover{background:#FFE9D6; border-color:#FFE9D6; color:#6C2909}
+.hero2 .btn-line{border-color:#FFD3B0; color:#fff}
+.hero2 .btn-line:hover{border-color:#fff; color:#fff; background:rgba(255,255,255,.12)}
+.cardsbox{grid-area:cards; align-self:end; padding-bottom:44px; min-width:0; display:flex; flex-direction:column; gap:12px}
+.next{align-self:flex-start; background:none; border:0; color:#FFD3B0; font:500 13px/1 var(--body); letter-spacing:.06em; cursor:pointer; padding:10px 4px; min-height:44px}
+.next:hover{color:#fff}
+.dscroll{display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch}
+.dscroll::-webkit-scrollbar{display:none}
+.dc{flex:0 0 clamp(138px, 13vw, 176px); scroll-snap-align:start; aspect-ratio:3 / 4; position:relative; background:linear-gradient(180deg,#4A2010,#1E0D05); overflow:hidden}
+.dc svg{position:absolute; inset:0; width:100%; height:100%}
+.dc span{position:absolute; left:0; bottom:0; right:0; padding:9px 12px; background:rgba(15,6,2,.72); color:#fff; font-size:12px; line-height:1.35}
+.dc span small{display:block; color:#FFC59A; font-size:11px}
+.info2{grid-area:info; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:20px; border-top:1px solid rgba(255,226,204,.38); padding:18px 0 28px; font-size:13px; color:#FFD3B0}
+.info2 strong{display:block; color:#fff; font-weight:500; margin-bottom:2px}
+@media (max-width: 960px){
+  .h2{grid-template-columns:minmax(0,1fr); grid-template-rows:none; row-gap:8px; grid-template-areas:"intro" "art" "head" "cards" "info"}
+  .art2 svg{height:300px}
+  .head2{padding-bottom:28px}
+  .cardsbox{padding-bottom:28px}
+  .info2{grid-template-columns:1fr; gap:12px}
+}
+@media (prefers-reduced-motion: reduce){.art2 svg{animation:none}}
+
+header.site .wrap{max-width:1480px; padding-inline:clamp(24px, 4vw, 56px)}
+
+/* Trust strip */
+.strip{border-block:1px solid var(--line); background:var(--bg2)}
+.strip ul{list-style:none; margin:0; padding:26px 0; display:flex; flex-wrap:wrap; gap:14px 44px; justify-content:space-between}
+.strip li{font-size:14px; letter-spacing:.06em; color:var(--mute); display:flex; align-items:center; gap:12px}
+.strip li::before{content:""; width:7px; height:7px; background:var(--gold); transform:rotate(45deg); flex:none}
+
+section{padding:110px 0}
+@media (max-width: 700px){section{padding:76px 0}}
+.head{display:flex; flex-direction:column; gap:18px; margin-bottom:56px; max-width:680px}
+.head p{color:var(--mute); font-size:18px}
+
+/* About */
+#about .grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:72px; align-items:start}
+#about .lead{font-family:var(--display); font-size:clamp(26px, 3vw, 36px); line-height:1.3; color:var(--fg)}
+.principles{display:grid; gap:0; margin-top:8px}
+.principle{padding:26px 0; border-top:1px solid var(--line)}
+.principle:last-child{border-bottom:1px solid var(--line)}
+.principle h3{margin-bottom:8px}
+.principle p{color:var(--mute)}
+@media (max-width: 900px){#about .grid{grid-template-columns:1fr; gap:40px}}
+
+/* Treatments */
+#treatments{background:var(--bg2); border-block:1px solid var(--line)}
+.cards{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line)}
+.card{background:var(--bg2); padding:34px 28px 30px; display:flex; flex-direction:column; gap:14px; min-height:260px; transition:background .3s}
+.card:hover{background:var(--card)}
+.card p{color:var(--mute); font-size:15.5px; line-height:1.6}
+.card a{margin-top:auto; font-size:14px; font-weight:600; letter-spacing:.06em; text-decoration:none; padding-top:10px}
+.card a span{display:inline-block; transition:transform .25s}
+.card a:hover span{transform:translateX(4px)}
+@media (max-width: 1060px){.cards{grid-template-columns:repeat(2, minmax(0,1fr))}}
+@media (max-width: 560px){.cards{grid-template-columns:1fr}.card{min-height:0}}
+
+/* Why */
+.pillars{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:48px}
+.pillar{display:flex; flex-direction:column; gap:14px; padding-top:26px; border-top:1px solid var(--gold)}
+.pillar p{color:var(--mute)}
+@media (max-width: 900px){.pillars{grid-template-columns:1fr; gap:36px}}
+
+/* Process */
+#process{background:var(--bg2); border-block:1px solid var(--line)}
+.steps{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:36px; counter-reset:s}
+.steps li{counter-increment:s; display:flex; flex-direction:column; gap:12px}
+.steps li::before{content:"0" counter(s); font-family:var(--display); font-size:48px; line-height:1; color:var(--gold)}
+.steps p{color:var(--mute); font-size:16px}
+@media (max-width: 960px){.steps{grid-template-columns:repeat(2, minmax(0,1fr))}}
+@media (max-width: 560px){.steps{grid-template-columns:1fr}}
+
+/* Reviews */
+.reviews{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:28px}
+figure.review{margin:0; background:var(--card); border:1px solid var(--line); padding:34px 30px; display:flex; flex-direction:column; gap:22px}
+.review blockquote{margin:0; font-family:var(--display); font-size:24px; line-height:1.35}
+.review figcaption{font-size:14px; color:var(--mute); margin-top:auto}
+@media (max-width: 960px){.reviews{grid-template-columns:1fr}}
+
+/* Contact */
+#contact{background:var(--bg2); border-top:1px solid var(--line)}
+#contact .grid{display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:72px}
+.info{display:flex; flex-direction:column; gap:30px}
+.info dl{margin:0; display:grid; gap:20px}
+.info dt{font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); font-weight:600}
+.info dd{margin:4px 0 0; color:var(--fg)}
+.hours{display:grid; grid-template-columns:auto 1fr; gap:6px 28px; max-width:320px; margin-top:4px}
+.hours span:nth-child(odd){color:var(--mute)}
+form.book{background:var(--card); border:1px solid var(--line); padding:38px; display:grid; gap:20px}
+.row{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+.field{display:flex; flex-direction:column; gap:8px; min-width:0}
+.field label{font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--mute); font-weight:600}
+.field input,.field select,.field textarea{font:inherit; font-size:16px; color:var(--fg); background:var(--bg); border:1px solid #6A4A38; border-radius:2px; padding:14px; min-height:50px; width:100%}
+.field textarea{min-height:110px; resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#A08676}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold); outline-offset:1px; border-color:var(--gold)}
+.fine{font-size:13.5px; color:var(--mute)}
+#formMsg{font-size:15px; min-height:1.4em; color:var(--gold-strong)}
+@media (max-width: 900px){#contact .grid{grid-template-columns:1fr; gap:48px} .row{grid-template-columns:1fr} form.book{padding:26px 20px}}
+
+/* Closing CTA */
+.closing{text-align:center; padding:100px 0; background:radial-gradient(700px 300px at 50% 0%, rgba(255,181,132,.12), transparent 70%), var(--bg)}
+.closing .wrap{display:flex; flex-direction:column; align-items:center; gap:28px}
+.closing h2{max-width:760px}
+
+footer.site{border-top:1px solid var(--line); padding:34px 0 calc(34px + env(safe-area-inset-bottom, 0px)); color:var(--mute); font-size:14px}
+footer.site .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 28px}
+
+/* Motion */
+.js .reveal{opacity:0; transform:translateY(22px); transition:opacity .8s ease, transform .8s ease}
+.js .reveal.in{opacity:1; transform:none}
+.draw{stroke-dasharray:1400; stroke-dashoffset:1400; animation:draw 2.6s .2s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1; transform:none; transition:none}
+  .draw{animation:none; stroke-dashoffset:0}
+  .btn,.card,.card a span{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Dental, home">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFB584" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M7 3C4.8 3 3 4.8 3 7.2c0 2 .8 3.4 1.5 5.2.7 1.8.7 3.8 1.2 6 .2.9 1 1.4 1.8 1.4 1 0 1.5-.9 1.8-2 .3-1.2.5-2.6 2.700-2.600s2.400 1.400 2.700 2.600c.3 1.100.8 2 1.800 2 .8 0 1.600-.5 1.800-1.400.5-2.200.5-4.200 1.200-6C20.200 10.600 21 9.200 21 7.200 21 4.800 19.200 3 17 3c-1.800 0-2.900.9-5 .9S8.800 3 7 3z"/></svg>
+      <span>Dental</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-gold" href="#contact">Book a consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<section class="hero2" aria-labelledby="h-hero">
+  <div class="h2">
+    <p class="intro2">From routine check-ups to complete smile rehabilitation, one calm and thorough approach to your dental health.</p>
+
+    <div class="art2">
+      <svg viewBox="0 0 240 430" role="img" aria-label="Illustration of a dental implant with a porcelain crown">
+        <defs>
+          <linearGradient id="crown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6EC"/><stop offset=".7" stop-color="#F6D3B3"/><stop offset="1" stop-color="#E9AC7F"/></linearGradient>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A3817"/><stop offset=".35" stop-color="#F0AE7C"/><stop offset=".6" stop-color="#C77540"/><stop offset="1" stop-color="#5E2A10"/></linearGradient>
+          <filter id="blur" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="7"/></filter>
+        </defs>
+        <ellipse cx="120" cy="414" rx="56" ry="9" fill="#2A0F04" opacity=".45" filter="url(#blur)"/>
+        <path d="M86 236h68l-6 150q-28 34-56 0z" fill="url(#metal)"/>
+        <g stroke="#3A1608" stroke-width="3.2" stroke-linecap="round" opacity=".85"><path d="M88 252h64M89 270h62M90 288h60M91 306h58M93 324h54M96 342h48M100 360h40"/></g>
+        <g stroke="#FFD3A8" stroke-width="1.2" stroke-linecap="round" opacity=".6"><path d="M90 256h60M91 274h58M92 292h56M93 310h54M95 328h50M98 346h44M102 364h36"/></g>
+        <rect x="92" y="214" width="56" height="26" rx="4" fill="#2B1208"/>
+        <ellipse cx="120" cy="208" rx="62" ry="10" fill="#FFB35C" filter="url(#blur)"/>
+        <ellipse cx="120" cy="208" rx="52" ry="5" fill="#FFD9A0"/>
+        <path d="M40 112C40 52 82 34 120 52c38-18 80 0 80 60 0 34-14 54-20 82H60c-6-28-20-48-20-82z" fill="url(#crown)"/>
+        <path d="M70 84c8-14 26-20 44-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+      </svg>
+    </div>
+
+    <div class="head2">
+      <h1 id="h-hero">Precise care for a <b>perfect smile</b></h1>
+      <div class="cta">
+        <a class="btn btn-gold" href="#contact">Book a consultation</a>
+        <a class="btn btn-line" href="#treatments">Explore treatments</a>
+      </div>
+    </div>
+
+    <div class="cardsbox">
+      <button class="next" id="nextBtn" type="button" aria-label="Show next dentist">Next &rarr;</button>
+      <div class="dscroll" id="dscroll" role="list" aria-label="Our dentists">
+        <div class="dc" role="listitem"><svg viewBox="0 0 120 160" aria-hidden="true"><circle cx="60" cy="62" r="24" fill="#7A3C1E"/><path d="M14 160c0-34 20-52 46-52s46 18 46 52z" fill="#7A3C1E"/></svg><span>Dr. [Name]<small>Principal dentist</small></span></div>
+        <div class="dc" role="listitem"><svg viewBox="0 0 120 160" aria-hidden="true"><circle cx="60" cy="62" r="24" fill="#6A3219"/><path d="M14 160c0-34 20-52 46-52s46 18 46 52z" fill="#6A3219"/></svg><span>Dr. [Name]<small>Implant specialist</small></span></div>
+        <div class="dc" role="listitem"><svg viewBox="0 0 120 160" aria-hidden="true"><circle cx="60" cy="62" r="24" fill="#7A3C1E"/><path d="M14 160c0-34 20-52 46-52s46 18 46 52z" fill="#7A3C1E"/></svg><span>Dr. [Name]<small>Orthodontist</small></span></div>
+      </div>
+    </div>
+
+    <div class="info2">
+      <div><strong>[Award or years of practice]</strong>Add a proud fact about your clinic</div>
+      <div><strong>[City], [Country]</strong>Mon to Sat, 10:00 am to 8:00 pm</div>
+      <div><strong>Advanced dental technology</strong>Digital scans and careful planning</div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-label="Our approach">
+  <div class="wrap">
+    <ul>
+      <li>Private consultations</li>
+      <li>Digital planning</li>
+      <li>Comfort-first care</li>
+      <li>Written treatment costs</li>
+    </ul>
+  </div>
+</div>
+
+<section id="experience" style="padding:96px 0 0" aria-label="The experience">
+  <div class="wrap">
+    <div class="gallery reveal">
+      <figure class="art">
+        <svg viewBox="0 0 600 400" role="img" aria-label="Illustration of a confident smile">
+          <defs>
+            <linearGradient id="tooth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9E4E1"/></linearGradient>
+            <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFB584" stop-opacity=".28"/><stop offset="1" stop-color="#FFB584" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="300" cy="200" r="190" fill="url(#glow)"/>
+          <circle cx="300" cy="200" r="170" fill="none" stroke="#3A2416"/>
+          <path d="M70 188Q300 74 530 188Q300 350 70 188Z" fill="#0E0805" stroke="#FFB584" stroke-width="1.6" stroke-linejoin="round"/>
+          <rect x="142" y="202.0" width="36" height="50" rx="15" transform="rotate(-6.0 160 227.0)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/><rect x="182" y="189.3" width="36" height="56" rx="15" transform="rotate(-4.3 200 217.3)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/><rect x="222" y="180.8" width="36" height="60" rx="15" transform="rotate(-2.6 240 210.8)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/><rect x="262" y="176.5" width="36" height="64" rx="15" transform="rotate(-0.9 280 208.5)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/><rect x="302" y="176.5" width="36" height="64" rx="15" transform="rotate(0.9 320 208.5)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/><rect x="342" y="180.8" width="36" height="60" rx="15" transform="rotate(2.6 360 210.8)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/><rect x="382" y="189.3" width="36" height="56" rx="15" transform="rotate(4.3 400 217.3)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/><rect x="422" y="202.0" width="36" height="50" rx="15" transform="rotate(6.0 440 227.0)" fill="url(#tooth)" stroke="#FFD0A8" stroke-opacity=".5"/>
+          <path d="M470 80l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#FFB584"/>
+          <path d="M118 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#FFB584" opacity=".8"/>
+        </svg>
+        <figcaption>A smile, carefully planned</figcaption>
+      </figure>
+      <figure class="art">
+        <svg viewBox="0 0 400 400" role="img" aria-label="Illustration of a treatment chair and light">
+          <defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD0A8" stop-opacity=".34"/><stop offset="1" stop-color="#FFD0A8" stop-opacity="0"/></linearGradient></defs>
+          <ellipse cx="200" cy="364" rx="150" ry="13" fill="#0E0805"/>
+          <path d="M198 84L110 280H250L274 84Z" fill="url(#beam)"/>
+          <g fill="none" stroke="#FFB584" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M348 360V76"/>
+            <path d="M348 76L262 62"/>
+            <ellipse cx="236" cy="70" rx="40" ry="14" transform="rotate(8 236 70)"/>
+            <path d="M150 360h110"/>
+            <path d="M205 316v44"/>
+            <path d="M112 304c0-9 7-16 16-16h132c9 0 16 7 16 16v12H112z"/>
+            <path d="M112 304L56 142Q52 124 70 120L98 112Q116 108 122 126L166 288"/>
+            <path d="M276 304L334 330L326 344L270 318"/>
+          </g>
+          <path d="M60 56l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#FFB584" opacity=".8"/>
+        </svg>
+        <figcaption>Calm treatment rooms</figcaption>
+      </figure>
+      <figure class="art">
+        <svg viewBox="0 0 400 400" role="img" aria-label="Illustration of dental mirror and probe">
+          <circle cx="200" cy="200" r="150" fill="none" stroke="#3A2416"/>
+          <circle cx="200" cy="200" r="110" fill="none" stroke="#3A2416" stroke-dasharray="3 8"/>
+          <g fill="none" stroke="#FFB584" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M120 340L238 178"/>
+            <circle cx="262" cy="146" r="40"/>
+            <circle cx="262" cy="146" r="29" stroke-opacity=".5"/>
+            <path d="M286 340L196 190"/>
+            <path d="M196 190c-6-10-4-20 6-24"/>
+            <path d="M110 336l22 12M280 332l20 14"/>
+          </g>
+          <path d="M330 80l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#FFB584"/>
+          <path d="M72 120l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#FFB584" opacity=".8"/>
+        </svg>
+        <figcaption>Precision in every detail</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="h-about">
+  <div class="wrap grid">
+    <div class="reveal">
+      <div class="eyebrow">About the practice</div>
+      <h2 id="h-about" style="margin-top:18px">Dentistry planned around you</h2>
+      <p class="lead" style="margin-top:28px">[Write 2 to 3 sentences about your clinic, your dentist and your philosophy of care.]</p>
+    </div>
+    <div class="principles reveal">
+      <div class="principle"><h3>Precision</h3><p>Careful diagnosis and clear imaging, so every decision is based on what we can see together.</p></div>
+      <div class="principle"><h3>Comfort</h3><p>Gentle technique, honest pacing and the option to pause at any moment.</p></div>
+      <div class="principle"><h3>Honesty</h3><p>You receive a written plan with costs before any treatment begins.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="treatments" aria-labelledby="h-treat">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Treatments</div>
+      <h2 id="h-treat">Care for every stage of your smile</h2>
+      <p>From routine check-ups to complete smile design.</p>
+    </div>
+    <div class="cards reveal">
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.500 15.500L21 21"/></svg><h3>Check-ups and cleaning</h3><p>A thorough exam, professional polish and personal advice for everyday care.</p><a href="#contact" data-t="Check-up and cleaning">Enquire <span>→</span></a></article>
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800z"/><path d="M19 17l.7 1.800 1.800.7-1.800.7L19 22l-.7-1.800-1.800-.7 1.800-.7z"/></svg><h3>Teeth whitening</h3><p>Safe, controlled whitening planned around your enamel and sensitivity.</p><a href="#contact" data-t="Teeth whitening">Enquire <span>→</span></a></article>
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v4H7z"/><path d="M9 10h6M9.500 13h5M10 16h4M11 19h2"/></svg><h3>Dental implants</h3><p>Permanent, natural-looking replacement for missing teeth.</p><a href="#contact" data-t="Dental implants">Enquire <span>→</span></a></article>
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3C4.8 3 3 4.8 3 7.2c0 2 .8 3.4 1.5 5.2.7 1.8.7 3.8 1.2 6 .2.9 1 1.4 1.8 1.4 1 0 1.500-.9 1.800-2 .3-1.200.5-2.600 2.700-2.600s2.400 1.400 2.700 2.600c.3 1.100.8 2 1.800 2 .8 0 1.600-.5 1.800-1.400.5-2.200.5-4.200 1.200-6C20.200 10.600 21 9.200 21 7.200 21 4.800 19.200 3 17 3c-1.800 0-2.900.9-5 .9S8.800 3 7 3z"/></svg><h3>Veneers and smile design</h3><p>Custom porcelain work to refine shape, shade and symmetry.</p><a href="#contact" data-t="Veneers and smile design">Enquire <span>→</span></a></article>
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15c0-5.500 4-10 9-10s9 4.500 9 10z"/><path d="M8 15v3M12 15v3M16 15v3"/></svg><h3>Aligners and braces</h3><p>Discreet straightening for teens and adults, with clear milestones.</p><a href="#contact" data-t="Aligners and braces">Enquire <span>→</span></a></article>
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3C4.8 3 3 4.8 3 7.2c0 2 .8 3.4 1.5 5.2.7 1.8.7 3.8 1.2 6 .2.9 1 1.4 1.8 1.4 1 0 1.500-.9 1.800-2 .3-1.200.5-2.600 2.700-2.600s2.400 1.400 2.700 2.600c.3 1.100.8 2 1.800 2 .8 0 1.600-.5 1.800-1.400.5-2.200.5-4.200 1.200-6C20.200 10.600 21 9.200 21 7.200 21 4.800 19.200 3 17 3c-1.800 0-2.900.9-5 .9S8.800 3 7 3z"/><path d="M12 9v6"/></svg><h3>Root canal treatment</h3><p>Comfortable treatment that saves a damaged tooth.</p><a href="#contact" data-t="Root canal treatment">Enquire <span>→</span></a></article>
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6.500 6 10.500a6 6 0 01-12 0C6 9.500 9 7 12 3z"/></svg><h3>Gum care</h3><p>Deep cleaning and long-term plans for healthy gums.</p><a href="#contact" data-t="Gum care">Enquire <span>→</span></a></article>
+      <article class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 2 2.500 3 4 3s3-1 4-3"/><path d="M9 10h.01M15 10h.01"/></svg><h3>Children's dentistry</h3><p>Gentle first visits and preventive care for young smiles.</p><a href="#contact" data-t="Children's dentistry">Enquire <span>→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section id="why" aria-labelledby="h-why">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Why choose us</div>
+      <h2 id="h-why">Done properly, once</h2>
+    </div>
+    <div class="pillars reveal">
+      <div class="pillar"><h3>Planned before treated</h3><p>Scans, photos and a clear plan come first, so you know the outcome before we begin.</p></div>
+      <div class="pillar"><h3>Unhurried visits</h3><p>Longer appointments mean time for questions and no rushed decisions.</p></div>
+      <div class="pillar"><h3>Clear costs</h3><p>Every step is priced in writing, with no surprises along the way.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" aria-labelledby="h-proc">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Your journey</div>
+      <h2 id="h-proc">How treatment works</h2>
+    </div>
+    <ol class="steps reveal">
+      <li><h3>Consultation</h3><p>We listen, examine and take scans and photos.</p></li>
+      <li><h3>Your plan</h3><p>A written plan with options, timings and costs.</p></li>
+      <li><h3>Treatment</h3><p>Comfortable visits, with a review at each stage.</p></li>
+      <li><h3>Aftercare</h3><p>Follow-ups and a maintenance routine to protect results.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="h-rev">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Patient stories</div>
+      <h2 id="h-rev">In their words</h2>
+    </div>
+    <div class="reviews reveal">
+      <figure class="review"><blockquote>[Add a real patient review here.]</blockquote><figcaption>Priya, Gum care</figcaption></figure>
+      <figure class="review"><blockquote>[Add a real patient review here.]</blockquote><figcaption>Siva, Dental implants</figcaption></figure>
+      <figure class="review"><blockquote>[Add a real patient review here.]</blockquote><figcaption>Hari, Root canal treatment</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="h-contact">
+  <div class="wrap grid">
+    <div class="info reveal">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2 id="h-contact" style="margin-top:18px">Book your consultation</h2>
+      </div>
+      <p style="color:var(--mute); max-width:440px">Tell us what you would like to improve. We will confirm a time by phone or message.</p>
+      <dl>
+        <div><dt>Visit</dt><dd>[Street address], [City] [Postcode]</dd></div>
+        <div><dt>Call or message</dt><dd>[Phone number] · [Email address]</dd></div>
+        <div><dt>Hours</dt><dd><div class="hours"><span>Mon to Fri</span><span>10:00 am to 8:00 pm</span><span>Saturday</span><span>10:00 am to 8:00 pm</span><span>Sunday</span><span>Closed</span></div></dd></div>
+      </dl>
+    </div>
+    <form class="book reveal" id="bookForm" novalidate>
+      <div class="row">
+        <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="Your number" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="f-treat">Treatment</label>
+          <select id="f-treat" name="treatment">
+            <option>Check-up and cleaning</option>
+            <option>Teeth whitening</option>
+            <option>Dental implants</option>
+            <option>Veneers and smile design</option>
+            <option>Aligners and braces</option>
+            <option>Root canal treatment</option>
+            <option>Gum care</option>
+            <option>Children's dentistry</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date"></div>
+      </div>
+      <div class="field"><label for="f-msg">Message (optional)</label><textarea id="f-msg" name="message" placeholder="Anything we should know?"></textarea></div>
+      <button class="btn btn-gold" type="submit">Send request</button>
+      <p id="formMsg" role="status" aria-live="polite"></p>
+      <p class="fine">Your details are used only to arrange your appointment.</p>
+    </form>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="h-close">
+  <div class="wrap reveal">
+    <h2 id="h-close">Your best smile starts with a conversation</h2>
+    <a class="btn btn-gold" href="#contact">Book a consultation</a>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Dental. All rights reserved.</span>
+    <span>[Registration number] · Privacy policy</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Owner setup: add the clinic WhatsApp number (digits with country code) to receive form requests.
+  var CONFIG = { whatsapp: "" };
+
+  document.documentElement.classList.add("js");
+
+  var burger = document.getElementById("burger");
+  var nav = document.getElementById("nav");
+  function setMenu(open){
+    nav.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  burger.addEventListener("click", function(){ setMenu(!nav.classList.contains("open")); });
+  nav.addEventListener("click", function(e){ if (e.target.tagName === "A") setMenu(false); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") setMenu(false); });
+
+
+  var hdr = document.querySelector("header.site");
+  function onScroll(){ hdr.classList.toggle("scrolled", window.scrollY > 40); }
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  var ds = document.getElementById("dscroll");
+  var nb = document.getElementById("nextBtn");
+  if (ds && nb) {
+    nb.addEventListener("click", function(){
+      var card = ds.querySelector(".dc");
+      var step = card ? card.getBoundingClientRect().width + 12 : 160;
+      var atEnd = ds.scrollLeft + ds.clientWidth >= ds.scrollWidth - 4;
+      ds.scrollTo({ left: atEnd ? 0 : ds.scrollLeft + step, behavior: "smooth" });
+    });
+  }
+
+  var els = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  var sel = document.getElementById("f-treat");
+  document.querySelectorAll(".card a[data-t]").forEach(function(a){
+    a.addEventListener("click", function(){ sel.value = a.getAttribute("data-t"); });
+  });
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  var form = document.getElementById("bookForm");
+  var msg = document.getElementById("formMsg");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    if (!name || !phone) { msg.textContent = "Please enter your name and phone number."; (name ? form.phone : form.name).focus(); return; }
+    var text = "Appointment request%0AName: " + encodeURIComponent(name) +
+      "%0APhone: " + encodeURIComponent(phone) +
+      "%0ATreatment: " + encodeURIComponent(form.treatment.value) +
+      (form.date.value ? "%0ADate: " + encodeURIComponent(form.date.value) : "") +
+      (form.message.value.trim() ? "%0AMessage: " + encodeURIComponent(form.message.value.trim()) : "");
+    var num = (CONFIG.whatsapp || "").replace(/\D/g, "");
+    if (num) {
+      msg.textContent = "Opening WhatsApp so you can send your request.";
+      window.open("https://wa.me/" + num + "?text=" + text, "_blank", "noopener");
+    } else {
+      msg.textContent = "This form is not connected yet. The clinic needs to add a WhatsApp number or email to receive requests.";
+    }
+  });
+})();
+</script>
+</body>
+</html>
